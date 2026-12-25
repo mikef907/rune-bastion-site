@@ -1,0 +1,37 @@
+@font-face{font-family:Cinzel;src:url(cinzel.ttf);font-weight:400 900;font-display:swap}
+:root{color-scheme:dark;--gold:#e3b96f;--ink:#e8e6e1;--soft:#b4bac6}
+*{box-sizing:border-box}
+body{margin:0;background:#0d121b;color:var(--ink);font:1.0625rem/1.65 system-ui,sans-serif}
+img{max-width:100%;height:auto}
+a{color:#8fc1ff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+h1,h2,.brand,.tag{font-family:Cinzel,Georgia,serif;line-height:1.2;text-wrap:balance}
+.skip{position:absolute;left:1rem;top:-5rem;padding:.5rem 1rem;background:#fff;color:#0d121b}
+.skip:focus{top:1rem}
+.bar,main{max-width:70rem;margin:auto;padding:1.25rem 1.25rem}
+.bar,.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem}
+.bar{justify-content:space-between}
+.bar a{color:var(--ink);text-decoration:none;padding:.5rem 0}
+.bar a:hover,.bar a[aria-current]{color:var(--gold);text-decoration:underline;text-underline-offset:.35em}
+.brand{display:flex;align-items:center;gap:.75rem;font-size:1.2rem;font-weight:700}
+.brand img{border-radius:9px}
+footer.bar{border-top:1px solid #2a3344;color:var(--soft);font-size:.9375rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:2rem;padding:1rem 0 3rem}
+.hero>img{justify-self:center;width:min(100%,27rem)}
+.hero h1{margin:0;font-size:clamp(2.75rem,7vw,5rem);color:var(--gold)}
+.tag{margin:.75rem 0 1.25rem;font-size:1.5rem}
+.hero p:not(.tag){max-width:34rem}
+.hero .status{color:var(--gold);font-weight:600}
+main h2{color:var(--gold);font-size:1.5rem}
+.shots{display:flex;gap:1rem;margin:0;padding:.25rem 0 1rem;list-style:none;overflow-x:auto}
+.shots li{flex:0 0 16.5rem}
+.shots img{display:block;border-radius:12px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1rem 3rem;padding:2rem 0 1rem}
+.features h2{margin-bottom:.25rem}
+.features p{margin-top:0;color:var(--soft)}
+.play{margin:1rem 0 3rem;font-size:1.1875rem}
+.legal{max-width:46rem;padding-bottom:4rem;overflow-wrap:anywhere}
+.legal h1{font-size:2rem;color:var(--gold)}
+.legal h2{margin-top:2.25rem;font-size:1.3rem}
+.legal aside{margin-top:3rem;border-top:1px solid #2a3344}
+@media(max-width:44rem){.hero{grid-template-columns:1fr}.hero>img{width:70%}}
